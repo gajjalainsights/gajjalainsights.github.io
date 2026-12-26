@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prasanthi Gajjala - Data Engineer</title>
+<meta name="description" content="Prasanthi Gajjala, data engineer and Palantir Foundry specialist: experience, projects, certifications and journey.">
+<style>
+:root{--bg:#0a0f1a;--card:#111a2b;--line:#22314d;--text:#e6edf7;--mute:#93a4c0;--acc:#2ee6c5;--acc2:#6ea8ff;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background-image:linear-gradient(#6ea8ff0a 1px,transparent 1px),linear-gradient(90deg,#6ea8ff0a 1px,transparent 1px);background-size:40px 40px}
+a{color:var(--acc)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line);scroll-margin-top:56px}
+h2{font-size:1.6rem;margin-bottom:24px}
+h2::before{content:"// ";color:var(--acc);font-family:var(--mono)}
+.proj{color:var(--acc);font-size:.95rem;margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+h3{font-size:1.05rem;margin-bottom:6px}
+.mute{color:var(--mute);font-size:.92rem}
+ul{padding-left:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font:13px var(--mono);border:1px solid var(--line);border-radius:6px;padding:4px 10px;color:var(--acc2)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;background:#0a0f1aee;border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding-top:14px;padding-bottom:14px}
+nav a{color:var(--mute);text-decoration:none;font:13px var(--mono)}
+nav a:hover{color:var(--acc)}
+</style>
+<nav><div class="wrap"><a href="#home">home</a><a href="#journey">journey</a><a href="#about">about</a><a href="#experience">experience</a><a href="#projects">projects</a><a href="#certifications">certifications</a><a href="#recognitions">recognitions</a><a href="#contact">contact</a></div></nav>
+
+<style>
+.hero{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-top:64px;padding-bottom:64px}
+.hero>div:first-child{flex:1 1 340px}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.1;margin:8px 0 12px}
+.role{color:var(--acc);font-family:var(--mono)}
+.photo{width:220px;height:220px;border-radius:50%;border:3px solid var(--acc);box-shadow:0 0 40px #2ee6c540;display:grid;place-items:center;font:700 3.5rem var(--mono);color:var(--acc);background:var(--card);overflow:hidden;margin:auto}
+.photo img{width:100%;height:100%;object-fit:cover}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{font:600 15px system-ui;padding:11px 20px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#05231d;cursor:pointer;text-decoration:none}
+.btn.alt{background:transparent;color:var(--acc)}
+#msg{margin-top:10px}
+</style>
+<div class="wrap">
+<header class="hero" id="home">
+  <div>
+    <p class="role">Technology Consultant · Data Engineer</p>
+    <h1>Prasanthi Gajjala</h1>
+    <p>Palantir Foundry specialist building enterprise data applications for pharmaceutical and telecom teams, with a passion for healthcare analytics.</p>
+    <div class="btns">
+      <a class="btn" href="Prasanthi_Gajjala_Resume.pdf" download>Download resume</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/prasanthi-gajjala-b8ab8b25a/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn alt" href="https://github.com/gajjalainsights" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn alt" href="https://public.tableau.com/app/profile/prasanthi.gajjala" target="_blank" rel="noopener">Tableau</a>
+      <a class="btn alt" href="#contact">Get in touch</a>
+    </div>
+    
+  </div>
+  <div class="photo" aria-label="Photo placeholder">PG</div>
+</header>
+
+<style>
+.path{display:flex;gap:0;overflow-x:auto;padding:8px 0 16px}
+.path button{flex:1 0 108px;background:none;border:0;color:var(--mute);font:13px var(--mono);cursor:pointer;position:relative;padding-top:30px}
+.path button::before{content:"";position:absolute;top:9px;left:0;right:0;height:2px;background:var(--line)}
+.path button::after{content:"";position:absolute;top:2px;left:calc(50% - 8px);width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.path button[aria-selected=true]{color:var(--acc)}
+.path button[aria-selected=true]::after{background:var(--acc);box-shadow:0 0 16px var(--acc)}
+.stop{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.media{flex:1 1 320px;min-width:0}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.thumbs button{width:64px;height:48px;padding:0;border:2px solid var(--line);border-radius:6px;overflow:hidden;cursor:pointer;background:none}
+.thumbs button[aria-pressed=true]{border-color:var(--acc)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.shot{aspect-ratio:4/3;border:2px dashed var(--line);border-radius:12px;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;overflow:hidden;color:var(--mute);font-size:3rem}
+.shot img{width:100%;height:100%;object-fit:contain;min-height:0;min-width:0}
+.story{flex:1 1 300px}
+.story h3{font-size:1.4rem}
+</style>
+<section id="journey">
+  <h2>My journey</h2>
+  <p class="mute">From healthcare claims in Bengaluru to data engineering in Texas. Pick a stop.</p>
+  <div class="path" id="path" role="tablist"></div>
+  <div class="card stop" aria-live="polite">
+    <div class="media"><div class="shot" id="shot"></div><p class="mute" id="cap"></p><div class="thumbs" id="thumbs"></div></div>
+    <div class="story"><p class="role" id="jwhen"></p><h3 id="jtitle"></h3><p id="jtext"></p>
+      <div class="btns"><button class="btn alt" id="prev">← Back</button><button class="btn" id="next">Next →</button></div></div>
+  </div>
+  <h3 style="margin:32px 0 12px">Off the clock</h3>
+  <div class="grid">
+    <div class="card"><h3>☕ Tea in a quiet corner</h3></div>
+    <div class="card"><h3>🚗 Long drives</h3></div>
+    <div class="card"><h3>🎵 Romantic and upbeat music</h3></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>I design, build and support applications on Palantir Foundry, from data connections and PySpark pipelines to ontology models and Workshop interfaces. My background spans pharmaceuticals, telecom, healthcare and university operations. I bring ownership, follow-through and a positive attitude to the teams I join. Healthcare analytics is the area I am passionate about: turning claims and clinical data into questions worth asking.</p>
+  <div class="grid" style="margin-top:24px">
+    <div class="card"><h3>Palantir Foundry</h3><div class="tags"><span>Pipeline Builder</span><span>Code Repositories</span><span>Ontology Manager</span><span>Workshop</span><span>AIP</span><span>Contour</span><span>Quiver</span><span>Automate</span><span>Data Lineage</span><span>Health Checks</span></div></div>
+    <div class="card"><h3>Code and data</h3><div class="tags"><span>Python</span><span>PySpark</span><span>SQL</span><span>TypeScript</span><span>AWS S3</span><span>Azure</span><span>Snowflake</span><span>Databricks</span><span>BigQuery</span><span>Tableau</span></div></div>
+    <div class="card"><h3>Delivery</h3><div class="tags"><span>CI/CD</span><span>Multi-environment deployment</span><span>Production troubleshooting</span><span>Stakeholder collaboration</span><span>Mentoring</span><span>Jira</span><span>Azure DevOps</span></div></div>
+  </div>
+</section>
+
+<style>
+.job{border-left:2px solid var(--acc);padding:0 0 28px 20px}
+.job ul{margin-top:6px}
+.proj{color:var(--acc);font-size:.95rem;margin-top:14px}
+.job .when{font:13px var(--mono);color:var(--acc2)}
+</style>
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job"><p class="when">Apr 2026 – Present</p><h3>Technology Consultant, Data Engineer · Infosys</h3><p class="proj">Client: Genentech · Contract Decision Management application on Palantir Foundry, for contract decisions, strategies, financial terms and stakeholder collaboration</p><ul><li>Independently owned and executed the end-to-end data migration from AWS S3 to Palantir Foundry, configuring Data Connections and ingestion workflows.</li><li>Developed PySpark and Pipeline Builder transformations that process CSV, JSON and ZIP files into Bronze-layer datasets, then cleanse and transform them into Silver-layer datasets.</li><li>Designed Ontology object types with multi-link relationships and configured action types, including function-backed actions with group-based access control.</li><li>Built and enhanced Workshop applications for draft, approval and publication stages, financial terms management and document uploads through media references.</li><li>Managed ontology definitions, pipeline configurations and application promotion across development and production environments.</li></ul></div>
+  <div class="job"><p class="when">Jan 2024 – Apr 2026</p><h3>Data Engineer · Telecom Gateway</h3><p class="proj">Client: AT&amp;T (Jun 2024 – Apr 2026) · Debugging, data ingestion and maintenance operations on Palantir Foundry (Jan 2025 – Apr 2026)</p><ul><li>Ingested and integrated SQL Server datasets into Snowflake and Palantir Foundry, using Azure for staging and Azure Key Vault for secure transfer.</li><li>Engineered complex PySpark transformations to cleanse, enrich and standardize operational datasets.</li><li>Established CI/CD checks, Data Expectations and automated Health Checks for pipeline performance, schema consistency and data freshness.</li><li>Developed and deployed an LLM-powered chatbot giving real-time, document-based support to maintenance operations teams.</li><li>Built Workshop modules for core telecom work and a tracker application, using AIP logic to summarize weekly status by project and assignee.</li><li>Applied logistic regression to predict recurring network faults and improve preventive maintenance.</li><li>Used linear regression to forecast network traffic volume and inform infrastructure scaling.</li><li>Deployed random forest models to classify customer complaints into actionable categories.</li><li>Gathered requirements with product owners and domain leads and delivered Ontology and Workshop enhancements.</li><li>Resolved high-priority production issues through root cause analysis: schema mismatches, TypeScript optimization, permissions and downstream failures.</li><li>Led data ingestion, modelling, semantic ontology creation and dashboard development in Foundry.</li></ul><p class="proj">Client: AT&amp;T · Ticketing application and dashboard reports (Jun – Dec 2024)</p><ul><li>Imported over 80 datasets and built and deployed 10 ETL pipelines in Pipeline Builder.</li><li>Scheduled builds for 50+ output datasets, with Data Expectations on primary keys and Health Checks on status and timing.</li><li>Designed 100+ object types and action types in Ontology Manager, with rules and forms to enable semantic search.</li><li>Set group and role permissions, Security Markings and row-level access to protect sensitive datasets.</li><li>Built a Workshop front-end application with complex logic and hundreds of variables.</li><li>Created Quiver reports and Workshop dashboards on ticketing workflow status, vendor pricing and inventory pricing.</li><li>Debugged and optimized workflows through root cause analysis.</li><li>Managed pipeline dependencies and priorities with stakeholders across Ontology, Workshop and Quiver.</li></ul><p class="proj">Client: NovoFiber (Apr – May 2024)</p><ul><li>Designed ETL processes on Palantir Foundry using SQL and PySpark.</li><li>Explored data from two sources in T-SQL, built an analysis pipeline and developed a Job and Task Management dashboard.</li><li>Analyzed user flow by UI page to find where users dropped off.</li><li>Compared actual sign-ups and subscriptions against sell-out targets.</li><li>Analyzed website traffic, conversion rates and customer feedback.</li></ul><p class="proj">Client: Total Recovery Health Clinic (Jan – Apr 2024)</p><ul><li>Analyzed claims with Postgres, AWS RDS and Google Colab, comparing billed and received amounts to support recovery from insurers.</li><li>Examined monthly billed amounts and provider trends with Matplotlib and Seaborn.</li><li>Identified denied claims and encounters per physician.</li></ul></div>
+  <div class="job"><p class="when">Aug – Dec 2023</p><h3>Software Engineer / Business Analyst · Zapcom Group</h3><ul><li>Devised a DataOps approach and architecture to connect a proposed chatbot to existing master data.</li><li>Coordinated cross-functional teams to deliver milestones in line with business goals.</li><li>Initiated API integration with client webhooks and optional parameters.</li><li>Led end-to-end testing, writing unit test scripts and validating with Postman.</li><li>Built a Power BI analytics dashboard that showed a 20% increase in Home Services sales.</li></ul></div>
+  <div class="job"><p class="when">Jun – Aug 2023</p><h3>Data Analyst Intern, Oncology Population Health · Parkland Hospitals</h3><ul><li>Verified and built reports, extracting ICD and CPT codes from EPIC.</li><li>Partnered with stakeholders and IT teams on SQL-based solutions.</li><li>Analyzed physician time utilization and chemotherapy follow-ups in Excel.</li><li>Implemented Float MA feedback analysis, giving a 20% reduction in patient encounter time.</li><li>Added metrics to the Huddle Dashboard to improve team communication.</li><li>Took part in charitable work in the Oncology department.</li></ul></div>
+  <div class="job"><p class="when">Dec 2021 – Jul 2022</p><h3>Data Analyst / University Lead · Tejas Networks</h3><ul><li>Used data analysis to improve hiring, comparing career fairs, campus events, job boards and referrals.</li><li>Identified the sources with the best candidates, most hires and best return on investment.</li><li>Built dashboards such as interview-to-hiring ratios in MS Office and Power BI, and optimized employee and hiring databases.</li></ul></div>
+  <div class="job"><p class="when">Jul 2012 – Dec 2021</p><h3>Data Analyst · BITS Pilani, Goa</h3><ul><li>Created SOPs for database management for the Health Centre and HR division.</li><li>Migrated Excel files to SQL Server to improve querying.</li><li>Used data mining to contribute to impactful Tableau presentations.</li><li>Analyzed enrolment data for demographic trends, admission rates and program preferences.</li><li>Analyzed research publications, citations and collaborations to identify areas for investment.</li><li>Evaluated resource use across departments and facilities to improve allocation.</li><li>Analyzed student placement rates across campuses.</li></ul></div>
+  <div class="job"><p class="when">Dec 2009 – Jul 2012</p><h3>Senior Healthcare Analyst · Cross Domains Solutions</h3><ul><li>Analyzed claims discrepancies and reported them using pivot tables.</li><li>Championed technology implementations that improved clinician workflow and system support.</li><li>Processed claims with CPT and ICD codes across several software platforms.</li><li>Earned the Alpine Climber and Extra Mile Performer awards.</li></ul></div>
+  <h3 style="margin:16px 0 8px">Education</h3>
+  <div class="card"><h3>M.S. in Business Analytics</h3><p class="mute">University of Dallas, Irving, Texas · Aug 2022 – May 2024</p></div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card"><h3>Contract Decision Management</h3><p>A Palantir Foundry application for contract decisions, financial terms and documents, moving from draft to approval to publication.</p></div>
+    <div class="card"><h3>Ticketing application and dashboards</h3><p>Maintenance ticketing in Foundry with role-based and row-level access, plus vendor and inventory pricing reports.</p></div>
+    <div class="card" style="grid-column:1/-1"><h3>M.S. thesis: CMS Medicare claims analysis (Aug 2022 – Dec 2023)</h3><p>Analytical observations, not accusations. <a href="https://youtu.be/HwHeZYQX0Dw" target="_blank" rel="noopener">Watch the project video</a></p>
+<p class="proj">Part D provider analysis, 2021 data · GCP VM, Google Storage, BigQuery SQL, Excel</p><ul><li>A nurse practitioner had very high pharmaceutical open payments, surfaced by focused analysis of the opioid Tramadol.</li><li>An internal medicine doctor had open payments above average.</li><li>A cardiologist prescribed Ozempic, a diabetes drug with weight loss uses that Medicare does not cover for weight loss.</li></ul>
+<p class="proj">Provider claims analysis, 2020 data (9 million rows) · GCP, BigQuery SQL, Colab, Python</p><ul><li>A gynaecology physician claimed orthopaedic CPT codes.</li><li>Vermont showed six times more opioid cases than California.</li><li>Georgia had more haematology cancer visits than North Carolina, a state of similar population.</li></ul></div>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <div class="grid">
+    <div class="card"><h3>Palantir Data Engineer</h3></div>
+    <div class="card"><h3>Palantir Foundry Application Developer</h3></div>
+    <div class="card"><h3>Azure Data Engineer</h3></div>
+  </div>
+</section>
+
+<style>
+.quote p{margin-bottom:12px}
+.quote figcaption{border-top:1px solid var(--line);padding-top:10px;font-family:var(--mono);font-size:13px}
+.stack{display:grid;gap:16px}
+.essay{border-color:var(--acc);font-family:Georgia,serif;font-size:1.08rem}
+.essay p{margin-bottom:16px}
+</style>
+<section id="recognitions">
+  <h2>Recognitions</h2>
+  <div class="stack">
+<figure class="card quote"><p>“I would like to recognize and appreciate Prasanthi's valuable contributions to the successful delivery of the [project]. She delivered some of the key components of the application, most importantly a successful data migration from the legacy system. Her dedication and commitment helped us reach our goal on time. I appreciate her technical expertise, sense of ownership and positive attitude in her work. Her willingness to take on responsibilities, collaborate with others, and support the team is very much appreciated.</p><p>I am grateful to have Prasanthi on our team.”</p><figcaption class="mute">Domain Lead · October 2026</figcaption></figure><figure class="card quote"><p>“Prasanthi is focused on results and her skills as a developer/programmer help deliver software features and fixes quickly. She does well with the management of any issues that we identify, as well as issues that she discovers herself. She continues to excel as the primary support for the [application] suite and is instrumental to the development and maintenance of the [application] Suite. In addition, Prasanthi is a pleasure to work with and makes our collaboration highly productive.”</p><figcaption class="mute">Technology and Business Leads · February 2026</figcaption></figure><figure class="card quote"><p>“I cannot THANK YOU enough. Appreciate you staying on top of it and resolving this in timely fashion.”</p><p>“I tell you it's work ethic which sets people aside and your work ethic shines.”</p><figcaption class="mute">Delivery Lead · May 2025</figcaption></figure>
+    <p class="mute">Earlier: Alpine Climber and Extra Mile Performer awards.</p>
+  </div>
+</section>
+
+<section id="daughter">
+  <h2>In my daughter's words</h2>
+  <div class="card essay">
+    <p>My mother is my favorite personality. She is most warm-hearted person. She is like a breath of fresh air and the room brightens up when she gives us her sunshine smile.</p>
+    <p>She is fair and has wavy long hair and has the most beautiful brown eyes. She has a lot of patience, but when I cross my limits, those same beautiful eyes burn with rage.</p>
+    <p>Her elegance and beauty are only two of the features that make her a queen. While others say ‘Apple of my eye’ I say ‘My mother is the diamond in the dark’.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card"><p>Email: <a href="mailto:gajjala.insights@gmail.com">gajjala.insights@gmail.com</a></p><p>LinkedIn: <a href="https://www.linkedin.com/in/prasanthi-gajjala-b8ab8b25a/" target="_blank" rel="noopener">prasanthi-gajjala</a></p><p>GitHub: <a href="https://github.com/gajjalainsights" target="_blank" rel="noopener">gajjalainsights</a></p><p>Tableau Public: <a href="https://public.tableau.com/app/profile/prasanthi.gajjala" target="_blank" rel="noopener">prasanthi.gajjala</a></p><p>Location: Frisco, Texas</p></div>
+</section>
+</div>
+<script>
+(()=>{
+// add a photo by putting its file name in "photo"
+const stops=[
+ {y:"2009",icon:"🏥",title:"Where it began: Bengaluru",text:"I started as a Senior Healthcare Analyst, working with medical claims and CPT and ICD codes.",photo:""},
+ {y:"2012",icon:"🎓",title:"Campus years: Goa",text:"Nine years as a Data Analyst at BITS Pilani, turning university records into insight.",photos:[["photos/bits.jpg","BITS Pilani, Goa: on the mic, hosting the cultural fest"]]},
+ {y:"2021",icon:"🤝",title:"Back to Bengaluru",text:"At Tejas Networks I used data to improve campus and university hiring.",photos:[["photos/tejas2.jpg","Tejas Networks: leading a team orientation session"],["photos/tejas1.jpg","Tejas Networks: a team lunch out together"]]},
+ {y:"2022–24",icon:"🎓",title:"A new chapter: M.S. in Business Analytics",text:"I moved into analytics study at the University of Dallas in August 2022 and graduated in May 2024. My thesis analyzed CMS Medicare claims.",photos:[["photos/msba1.jpg","Graduation day, May 2024: caps, gowns and University of Dallas hoods"],["photos/msba2.jpg","Celebrating with friends from the M.S. Business Analytics journey"]]},
+ {y:"2023",icon:"💡",title:"Learning by doing",text:"An oncology analytics internship at Parkland and a role at Zapcom.",photos:[["photos/parkland.jpg","Summer 2023: with the group at Parkland Hospitals"],["photos/zapcom1.jpg","Zapcom: a working session by the whiteboard"],["photos/zapcom2.jpg","Zapcom: unwinding with the team over dinner"]]},
+ {y:"2024",icon:"🛠️",title:"Becoming a data engineer",text:"Graduated, and built Palantir Foundry solutions at Telecom Gateway, including for AT&T.",photos:[["photos/rangr1.jpg","December 2024: all smiles with the Rangr Data team"],["photos/rangr2.jpg","December 2024: visiting the Rangr office"]]},
+ {y:"2025",icon:"🪔",title:"Celebrating together",text:"Some of the best parts of work happen away from the desk: festivals, farewells and time with the team.",photos:[["photos/att1.jpg","Diwali lunch, October 2025: festive colors around one table"],["photos/att2.jpg","Diwali lunch, October 2025: thumbs up by the lake"],["photos/att3.jpg","Diwali lunch, October 2025: the team by the lake"],["photos/att4.jpg","Saying goodbye and good luck to a colleague"]]},
+ {y:"2026",icon:"🚀",title:"Today",text:"Technology Consultant at Infosys, building applications for Genentech.",photo:""}
+];
+const $=i=>document.getElementById(i),path=$("path");let n=0;
+function show(i){
+  n=(i+stops.length)%stops.length;const s=stops[n];
+  [...path.children].forEach((b,k)=>b.setAttribute("aria-selected",k===n));
+  $("jwhen").textContent=s.y;$("jtitle").textContent=s.title;$("jtext").textContent=s.text;
+  const box=$("shot"),th=$("thumbs"),cap=$("cap");box.textContent="";th.textContent="";cap.textContent="";
+  const list=s.photos||[];
+  const big=k=>{const im=new Image();im.src=list[k][0];im.alt=list[k][1];box.replaceChildren(im);cap.textContent=list[k][1];[...th.children].forEach((t,j)=>t.setAttribute("aria-pressed",j===k))};
+  if(list.length>1)list.forEach((p,k)=>{const t=document.createElement("button");t.type="button";const im=new Image();im.src=p[0];im.alt="Show: "+p[1];t.append(im);t.onclick=()=>big(k);th.append(t)});
+  if(list.length)big(0);else box.textContent=s.icon;
+  const b=path.children[n];path.scrollTo({left:b.offsetLeft-path.offsetLeft-(path.clientWidth-b.clientWidth)/2});
+}
+stops.forEach((s,i)=>{const b=document.createElement("button");b.type="button";b.role="tab";b.textContent=s.y;b.onclick=()=>show(i);path.append(b)});
+$("prev").onclick=()=>show(n-1);$("next").onclick=()=>show(n+1);
+show(0);
+})();
+</script>
+</body>
+</html>
